@@ -1,6 +1,6 @@
 # No-code app audit
 
-A free, read-only audit skill for Claude Code, from [Red Center Studio](https://redcenterstudio.com). Run it before you [migrate your Bubble app for free](https://redcenterstudio.com/app-mover/) with the free migration kit. Point it at an app you built on a no-code platform and it writes two files:
+A free, read-only audit skill for Claude Code, from [Red Center Studio](https://redcenterstudio.com). Run it before you [migrate your Bubble app for free](https://redcenterstudio.com/app-mover/free-kit/) with the free migration kit. Point it at an app you built on a no-code platform and it writes two files:
 
 - **`audit.md`**: a plain-language report. What is in the app, a complexity score, who can do what, what maps cleanly to code, what needs care, and what does not move automatically.
 - **`app-spec.json`**: the app's structure in neutral terms (data, option lists, permissions, pages, workflows, integrations), checked against a published [JSON Schema](skills/audit/spec/app-spec.schema.json). Any developer or tool can build from it.
@@ -91,7 +91,7 @@ Remove these rules when you want Claude to build or edit Bubble apps again.
 
 The report and the app spec are yours to use with any developer. If you would rather have the move done for you:
 
-- [Free Bubble migration kit](https://redcenterstudio.com/app-mover/): every page of your app rebuilt as code you own, free for apps of up to 25 pages, starting with a free 5-page preview.
+- [Free Bubble migration kit](https://redcenterstudio.com/app-mover/free-kit/): every page of your app rebuilt as code you own, free for apps of up to 25 pages, starting with a free 5-page preview.
 - [Data Migrator](https://redcenterstudio.com/app-mover/?tab=data#run): moves your Bubble® schema, records, R2 files, privacy rules, and 301 redirects with a free trial of up to 5,000 records.
 - [Website and app migrations](https://redcenterstudio.com/services/website-migrations/) & [Project Blueprint](https://redcenterstudio.com/services/project-blueprint/): done-for-you app migrations from `$199 USD` after a free quote, and scoped architecture blueprints.
 - Step-by-step guide: [How to audit your Bubble app before migrating](https://redcenterstudio.com/knowledge-base/audit-bubble-app-before-migrating/).
