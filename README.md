@@ -1,6 +1,6 @@
 # No-code app audit
 
-A free, read-only audit skill for Claude Code, from [Red Center Studio](https://redcenterstudio.com). Run it before you [migrate your Bubble app for free](https://redcenterstudio.com/app-mover/free-kit/) with the free migration kit. Point it at an app you built on a no-code platform and it writes two files:
+A free, read-only audit skill for Claude Code, from [Red Center Studio](https://redcenterstudio.com). Run it before you [migrate your Bubble® app for free](https://redcenterstudio.com/app-mover/free-kit/) with the free migration kit. Point it at an app you built on a no-code platform and it writes two files:
 
 - **`audit.md`**: a plain-language report. What is in the app, a complexity score, who can do what, what maps cleanly to code, what needs care, and what does not move automatically.
 - **`app-spec.json`**: the app's structure in neutral terms (data, option lists, permissions, pages, workflows, integrations), checked against a published [JSON Schema](skills/audit/spec/app-spec.schema.json). Any developer or tool can build from it.
@@ -89,30 +89,16 @@ Remove these rules when you want Claude to build or edit Bubble apps again.
 
 ## Migrate your Bubble app for free
 
-The report and the app spec are yours to use with any developer. If you would rather have the move done for you:
+The report and the app spec are yours to use with any developer. If you would rather have the move done for you, the [free Bubble migration kit](https://redcenterstudio.com/app-mover/free-kit/) rebuilds every page of your app as code you own, and that page has the current limits and prices. A step-by-step guide: [How to audit your Bubble app before migrating](https://redcenterstudio.com/knowledge-base/audit-bubble-app-before-migrating/).
 
-- [Free Bubble migration kit](https://redcenterstudio.com/app-mover/free-kit/): every page of your app rebuilt as code you own, free for apps of up to 25 pages, starting with a free 5-page preview.
-- [Data Migrator](https://redcenterstudio.com/app-mover/?tab=data#run): moves your Bubble® schema, records, R2 files, privacy rules, and 301 redirects with a free trial of up to 5,000 records.
-- [Website and app migrations](https://redcenterstudio.com/services/website-migrations/) & [Project Blueprint](https://redcenterstudio.com/services/project-blueprint/): done-for-you app migrations from `$199 USD` after a free quote, and scoped architecture blueprints.
-- Step-by-step guide: [How to audit your Bubble app before migrating](https://redcenterstudio.com/knowledge-base/audit-bubble-app-before-migrating/).
-
-### How it works / what it costs / what you own
-
-- **Free audit (this repo)**: read-only structural audit (`audit.md` + `app-spec.json`), zero write tools, runs locally.
-- **Free migration kit (USD)**: apps of up to 25 pages are free, with no card needed. Every page is built for you; workflows are left for you to finish, with a detailed handover prompt for your own AI coding agent and a report of what moved and what did not. A free 5-page preview comes first.
-- **Bigger apps**: 26 to 100 pages is `$49.99 USD` one time (includes a data pass of up to 10,000 records and 1 GB of files). Over 100 pages, ask for a free quote.
-- **Done for you**: we finish the app for you from `$199 USD`, then a custom quote, through the [free quote form](https://redcenterstudio.com/services/website-migrations/).
-- **Fable Polish**: `$79 USD` for 15 extra polish rounds in the editor. It is the only add-on.
-- **Data move**: free trial of up to 5,000 records and 1 GB of files, once per app. Bigger data moves are included with the paid kit or quoted free.
-- **What you own**: all of the TypeScript, React, Hono, and Drizzle code, hosted in your own Cloudflare account, plus this MIT-licensed open-source audit skill.
-- **Security & contact**: Report vulnerabilities or questions to `hello@redcenterstudio.com`.
+Questions or security reports: `hello@redcenterstudio.com`.
 
 ## For developers
 
 The spec schema has its own tests. With Node.js 22.18 or later:
 
 ```
-npm install
+npm ci
 npm test
 npm run validate -- path/to/app-spec.json
 ```
